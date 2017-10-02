@@ -1,7 +1,11 @@
-The wikipage for Yedino project is currently run by a wider community, please see the link below.
 
-That wikipage is **not** official, it is for research and development.
+Please follow instructions/README from the code, or:
 
-For official downloads and help use this official page Yedino, not YedinoCommunity.
+* https://github.com/yedino/galaxy42/ source code is the home page of project, for now
+* https://yedino.org (when ready)
+* https://yedino.pl (when ready)
 
-[Wiki for Research - by YedinoCommunity](https://github.com/yedinocommunity/galaxy42/wiki)
+
+***
+
+For advanced users / research - see [Wiki for Research - by YedinoCommunity](https://github.com/yedinocommunity/galaxy42/wiki)
